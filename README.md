@@ -15,7 +15,7 @@
 - 🔍 À la recherche d'un **stage PFA** pour mettre mes compétences en pratique
 - 🌱 En apprentissage continu — toujours en train d'explorer de nouvelles technos
 - 📍 Casablanca, Maroc
-- 📫 Contact : **[zouhair.khayour25@gmail.com@gmail.com]**
+- 📫 Contact : **zouhair.khayour25@gmail.com**
 
 ---
 
@@ -70,18 +70,6 @@
 - 🔨 Développement de projets web full stack pour enrichir mon portfolio
 - 📚 Préparation de mon **stage PFA** — disponible dès que possible
 - 🌐 Approfondissement de **Django REST Framework** et intégration frontend/backend
-
----
-
-## 🤝 Me contacter
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/zouhair-khayour)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ton.email@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zouhair-sS)
-
-</div>
 
 ---
 
