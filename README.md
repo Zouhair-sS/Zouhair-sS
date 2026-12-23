@@ -1,78 +1,124 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Salut%2C+je+suis+Zouhair+Khayour+%F0%9F%91%8B;Full+Stack+Developer+in+the+making;Python+%C2%B7+Django+%C2%B7+Java+%C2%B7+JavaScript;%F0%9F%94%8D+Open+to+PFA+Internship" alt="Typing SVG" />
+# Hi, I'm Zouhair Khayour 👋
 
-<img src="https://komarev.com/ghpvc/?username=Zouhair-sS&label=Vues+du+profil&color=58A6FF&style=flat-square" alt="vues profil" />
+### 4th-Year Computer Engineering Student @ EMSI
+
+**Data & AI Track** · Software Engineering · Data-Driven Applications
+
+<p>
+  <img src="https://img.shields.io/badge/Focus-Data%20%26%20AI-2563EB?style=for-the-badge" alt="Data and AI" />
+  <img src="https://img.shields.io/badge/Background-Software%20Engineering-0F766E?style=for-the-badge" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Internships-16A34A?style=for-the-badge" alt="Open to internships" />
+</p>
+
+📍 Casablanca, Morocco · 📧 [Email me](mailto:zouhair.khayour25@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 À propos de moi
+## 👨‍💻 About Me
 
-- 🎓 Élève Ingénieur en **Ingénierie Informatique** — 3ème année
-- 💻 Passionné par le **développement web full stack** — du backend à l'interface
-- 🔍 À la recherche d'un **stage PFA** pour mettre mes compétences en pratique
-- 🌱 En apprentissage continu — toujours en train d'explorer de nouvelles technos
-- 📍 Casablanca, Maroc
-- 📫 Contact : **zouhair.khayour25@gmail.com**
+I'm a fourth-year Engineering student in **Computer Engineering & Networks at EMSI**, following the **Data & AI academic track**.
 
----
+My background is in software development and database systems. I'm now building on that foundation to explore how data can be collected, modelled and transformed into useful applications and insights.
 
-## 🛠️ Compétences techniques
+I'm particularly interested in **data analysis, machine learning fundamentals, recommendation systems and data-driven software**. I enjoy learning by building practical projects and understanding the engineering decisions behind them.
 
-**Langages**
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frameworks & Librairies**
-
-![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-**Bases de données**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-
-**Outils**
-
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+- 🎓 **Education:** 4th-Year Computer Engineering Student — EMSI
+- 🧭 **Academic track:** Data & AI
+- 💻 **Background:** Software development, web applications and databases
+- 🌱 **Current focus:** Python, data preparation, machine learning and recommendation systems
+- 💼 **Opportunity:** Open to internship opportunities in Data & AI and related software/data roles
+- 📍 **Location:** Casablanca, Morocco
 
 ---
 
-## 📊 Statistiques GitHub
+## 🔎 Current Focus
+
+- Strengthening my Python skills for data-oriented projects.
+- Learning to assess, clean, prepare and structure datasets.
+- Building a solid foundation in machine learning concepts.
+- Exploring relational, document and graph data models.
+- Understanding recommendation approaches through practical implementation.
+
+---
+
+## 🚀 Selected Projects
+
+### 🎬 Movie Recommendation Platform
+**Node.js · Express · MongoDB · Neo4j**
+
+A movie discovery application combining document and graph databases. Movie and rating data are stored in MongoDB, while Neo4j models users, movies and rating relationships. The recommendation API implements **graph-based collaborative filtering**, with a popularity-based fallback when personalised recommendations are unavailable.
+
+[Explore the repository →](https://github.com/Zouhair-sS/recom_movies)
+
+### 💰 Aurem — Personal Finance Manager
+**Laravel · Vue.js 3 · MySQL · JWT · Chart.js**
+
+A full-stack finance management application for tracking income and expenses, organising categories, planning budgets and visualising financial activity. It includes separate user and admin areas and a bilingual interface.
+
+[Explore the repository →](https://github.com/Zouhair-sS/Aurem)
+
+### 🏦 NovaBank — Banking Management Application
+**Python · Django · MySQL · Bootstrap · Chart.js**
+
+A Django web application demonstrating banking workflows, including account and transaction management, card operations, user dashboards, notifications and administration tools.
+
+[Explore the repository →](https://github.com/Zouhair-sS/NovaBank)
+
+---
+
+## 🧰 Technologies
+
+*Technologies I have worked with through coursework and projects.*
+
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+
+**Data & Databases**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+
+**Frameworks & Development**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to learning opportunities, collaboration and internships where I can contribute, learn from a team and grow as an engineer.
+
+- 📧 **Email:** [zouhair.khayour25@gmail.com](mailto:zouhair.khayour25@gmail.com)
+- 📍 **Casablanca, Morocco**
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zouhair-sS&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Zouhair-sS&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Zouhair-sS&theme=tokyonight&hide_border=true" alt="Streak GitHub" />
-</div>
-
----
-
-## 🚀 Ce sur quoi je travaille
-
-- 🔨 Développement de projets web full stack pour enrichir mon portfolio
-- 📚 Préparation de mon **stage PFA** — disponible dès que possible
-- 🌐 Approfondissement de **Django REST Framework** et intégration frontend/backend
-
----
-
-<div align="center">
-  <i>💬 "D'abord, résous le problème. Ensuite, écris le code." – John Johnson</i>
+  <sub>Learning continuously. Building thoughtfully. Improving with every project.</sub>
 </div>
